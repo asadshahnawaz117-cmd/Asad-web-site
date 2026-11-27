@@ -1,0 +1,6 @@
+{
+  "name": "Tripco — Explore the World",
+  "description": "Discover curated travel destinations, hotels, flights, and coastal adventures worldwide with Tripco.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
